@@ -1,0 +1,8 @@
+0:0:0:0:0:0:0:1 - - [23/Jul/2026:17:13:54 +0530] "GET /TemperatureConverter/ HTTP/1.1" 200 5162
+0:0:0:0:0:0:0:1 - - [23/Jul/2026:17:13:54 +0530] "GET /TemperatureConverter/ HTTP/1.1" 200 5162
+0:0:0:0:0:0:0:1 - - [23/Jul/2026:17:13:54 +0530] "GET /TemperatureConverter/style.css HTTP/1.1" 200 10832
+0:0:0:0:0:0:0:1 - - [23/Jul/2026:17:13:55 +0530] "GET /favicon.ico HTTP/1.1" 200 21630
+0:0:0:0:0:0:0:1 - - [23/Jul/2026:17:14:09 +0530] "POST /TemperatureConverter/convert HTTP/1.1" 200 5481
+0:0:0:0:0:0:0:1 - - [23/Jul/2026:17:14:26 +0530] "POST /TemperatureConverter/convert HTTP/1.1" 200 5482
+0:0:0:0:0:0:0:1 - - [23/Jul/2026:17:16:59 +0530] "GET /TemperatureConverter/ HTTP/1.1" 200 5162
+0:0:0:0:0:0:0:1 - - [23/Jul/2026:17:20:30 +0530] "GET /TemperatureConverter/ HTTP/1.1" 200 5162
